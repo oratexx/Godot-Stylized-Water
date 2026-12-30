@@ -1,4 +1,4 @@
-# Fix the Lighthouse
+# Godot Stylized Water
 
 A stylized island work in progress. Made with Godot 4.8.
 
